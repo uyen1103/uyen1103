@@ -37,7 +37,7 @@ My approach is simple: understand the problem first, then build the interface, w
 ## 🚀 Featured Work
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=uyen1103&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229260566%3Fv%3D4" alt="uyen1103 projects visual" />
+  <img src="https://www.gitskins.com/api/section/projects?username=uyen1103&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229260566%3Fv%3D4" alt="uyen1103 projects visual" />
 </p>
 
 <p align="center"><sub>👇 Click a project to open its repo</sub></p>
@@ -45,10 +45,11 @@ My approach is simple: understand the problem first, then build the interface, w
 <p align="center">
   <a href="https://github.com/uyen1103/smart-url-serverless-aws"><img src="https://img.shields.io/badge/⚡_LinkPulse-AWS_serverless-2f81f7?style=for-the-badge" alt="LinkPulse" /></a>
   <a href="https://github.com/RyO-HTP/Ung_dung_dam_thoai"><img src="https://img.shields.io/badge/📻_Đàm_Thoại-Kotlin_·_Compose-7F52FF?style=for-the-badge" alt="Đàm Thoại" /></a>
-  <a href="https://github.com/uyen1103/cinema-booking-system"><img src="https://img.shields.io/badge/🎬_Cinema_Booking-PHP_·_MySQL-777BB4?style=for-the-badge" alt="Cinema Booking System" /></a>
   <br/>
-  <a href="https://github.com/lvt17/tcp-chat-app"><img src="https://img.shields.io/badge/💬_TCP_Chat_App-Python_·_Socket-3776AB?style=for-the-badge" alt="TCP Chat App" /></a>
-  <a href="https://github.com/uyen1103/trie-keyword-suggestion"><img src="https://img.shields.io/badge/🔎_Trie_Suggestion-Python_·_SQLite-0f9d8a?style=for-the-badge" alt="Trie Keyword Suggestion" /></a>
+  <a href="https://github.com/uyen1103/cinema-booking-system"><img src="https://img.shields.io/badge/🎬_Cinema-PHP_·_MySQL-777BB4?style=for-the-badge" alt="Cinema" /></a>
+  <a href="https://github.com/lvt17/tcp-chat-app"><img src="https://img.shields.io/badge/💬_TCP-Python_·_Socket-3776AB?style=for-the-badge" alt="TCP" /></a>
+  <br/>
+  <a href="https://github.com/uyen1103/trie-keyword-suggestion"><img src="https://img.shields.io/badge/🔎_Trie-Python_·_SQLite-0f9d8a?style=for-the-badge" alt="Trie" /></a>
 </p>
 
 <details>
@@ -146,9 +147,11 @@ My approach is simple: understand the problem first, then build the interface, w
 
 ## 📊 GitHub Analytics
 
-<table>
-<tr><td align="center"><b>5</b><br/><sub>repos</sub></td><td align="center"><b>3</b><br/><sub>stars</sub></td><td align="center"><b>209</b><br/><sub>contributions</sub></td></tr>
-</table>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=uyen1103&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229260566%3Fv%3D4" alt="uyen1103 stats visual" />
+</p>
+
+<p align="center"><code>213 contributions</code> · <code>3 day streak</code></p>
 
 
 ## 📬 Let's Connect & Build Together
