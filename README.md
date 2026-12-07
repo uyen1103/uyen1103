@@ -1,7 +1,7 @@
 <h1 align="center">Hey 👩‍💻 I'm Nguyen Thao Uyen</h1>
 
 <p align="center">
-  <img src="girl-coder.gif" alt="Pixel-art girl coding at night" width="100%" />
+  <img src="night-coder.gif" alt="Pixel-art girl coding at night" width="100%" />
 </p>
 
 <p align="center">
