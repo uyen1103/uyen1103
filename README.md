@@ -98,34 +98,37 @@ My process is simple: understand the problem first, build the interface, connect
 ### 🔹 Team Lead & Frontend Engineer — LinkPulse
 *Oct 2026 – Dec 2026 • Team of 5 • [Repo](https://github.com/uyen1103/smart-url-serverless-aws)*
 
-- Built the entire frontend in plain HTML, CSS and JavaScript: dashboard, link management, protection, warning and error pages.
-- Connected the interface to the real API through API Gateway and Lambda, with polling and click charts.
+- Built the entire frontend in plain HTML, CSS and JavaScript: shortening page, link list, analytics dashboard, protection, warning and error pages.
+- Connected the interface to the real API through API Gateway and Lambda. Average delay from click to stats is 1.58 s (measured over 30 runs, target under 10 s).
 - Deployed to S3 and CloudFront with scripts, ran E2E tests on AWS and wrote AWS operations scripts and security docs.
 
 ### 🔹 Mobile UI Engineer — Đàm Thoại
-*Oct 2026 – Dec 2026 • Team of 5, 6 weeks • [Repo](https://github.com/RyO-HTP/Ung_dung_dam_thoai)*
+*Oct 2026 – Dec 2026 • Team of 5 • [Repo](https://github.com/RyO-HTP/Ung_dung_dam_thoai)*
 
-- Built the app interface with Kotlin and Jetpack Compose: channels, events, members, emergency alerts and navigation.
+- Built the app interface with Kotlin and Jetpack Compose: 38 screens and states, covering channels, events, members, emergency alerts and navigation.
 - Integrated QR scanning with CameraX and ML Kit, and QR display with ZXing.
+- Completed 9 of 12 requirement groups, with 2 partial and 1 not done.
 - Replaced mock data with live server data and fixed session, profile and channel issues on real devices.
-- Top contributor by commits in the team repository.
 
 ### 🔹 Trie Keyword Suggestion — Team Lead, Integration & Testing
-*Jul 2026 • Algorithms project • [Repo](https://github.com/uyen1103/trie-keyword-suggestion)*
+*Jul 2026 • Team project • Algorithms • [Repo](https://github.com/uyen1103/trie-keyword-suggestion)*
 
 - Prefix search and longest common prefix using divide and conquer, with Top-K ranking by frequency and recency.
-- Search history stored in SQLite, with unit tests for the Trie, ranker and database.
+- Search history stored in SQLite, with 21 unit tests for the Trie, ranker and database.
+- Wrote 4 design documents: architecture, Trie research, ranking and database schema.
 
 ### 🔹 Cinema Booking System — Team Lead
 *Apr 2026 – May 2026 • Team of 4, Web Programming course • [Repo](https://github.com/uyen1103/cinema-booking-system)*
 
-- Customer and admin areas in plain PHP with MVC and OAuth login: booking, seat selection, promotions, invoices and revenue reports.
+- Plain PHP MVC website with 13,000 lines of PHP and two areas, customer and admin: booking, seat selection, promotions, invoices and revenue reports.
 - Followed the use cases, UML and Figma wireframes from the Systems Analysis and Design project.
+- Wrote a full-system test checklist for the final submission.
 
 ### 🔹 TCP Chat App — Protocol & Testing
 *Mar 2026 – Apr 2026 • Team project • [Repo](https://github.com/lvt17/tcp-chat-app)*
 
-- Wrote the message protocol specification (JSON), the shared protocol module and its unit tests.
+- Wrote the message protocol specification (JSON) with 10 message types, and the shared protocol module.
+- Wrote unit tests covering 5 scenarios: single connection, concurrent, message format, broadcast and disconnect.
 
 ### 🎓 Information Technology Student — University of Transport HCMC
 *2024 – Present • Ho Chi Minh City, Vietnam*
@@ -158,9 +161,6 @@ My process is simple: understand the problem first, build the interface, connect
 ## 📬 Let's Connect & Build Together
 
 Whether you're looking for a frontend or mobile intern, or just want to talk about a project, feel free to reach out:
-
-- 💼 **GitHub:** [github.com/uyen1103](https://github.com/uyen1103)
-- ✉️ **Email:** [nguyenuyen2017tn@gmail.com](mailto:nguyenuyen2017tn@gmail.com)
 
 <p align="center">
   <a href="https://github.com/uyen1103"><img src="https://img.shields.io/badge/GitHub-uyen1103-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
