@@ -18,15 +18,16 @@
 
 ## 👩‍💻 About Me
 
-I'm **Nguyen Thao Uyen**, a Software Engineer in the making based in Ho Chi Minh City, Vietnam. I'm a third-year Information Technology student specializing in **Frontend and Mobile**, and I like turning requirements into screens people can actually use.
+Hi, I'm **Nguyen Thao Uyen**. I'm a third-year IT student in Ho Chi Minh City, focusing on **Frontend and Mobile**. I enjoy turning requirements into screens people actually want to use.
 
-My approach is simple: understand the problem first, then build the interface, wire it to a real API and test it on real devices before calling it done.
+My process is simple: understand the problem first, build the interface, connect it to a real API, then test it on real devices before calling it done.
 
-- 🚀 **Team Lead & Frontend** on **LinkPulse**, a link shortener with click analytics running on AWS serverless.
-- 📱 **Mobile UI** for **Đàm Thoại**, a push-to-talk app for event crews, built with Kotlin and Jetpack Compose.
-- 📐 Writing **use cases, UML and Figma wireframes**, so I can work closely with backend engineers.
-- 🎯 Looking for a **Software Engineer internship** to work on real products with an engineering team.
+- 🚀 Team Lead & Frontend on **LinkPulse**, a link shortener with click analytics on AWS serverless.
+- 📱 Mobile UI on **Đàm Thoại**, a push-to-talk app for event crews, built with Kotlin and Jetpack Compose.
+- 📐 I write use cases, UML and Figma wireframes so I can work closely with backend engineers.
+- 🎯 Now looking for a **Software Engineer internship** where I can ship real products with a team.
 
+  
 ## ⚡ Core Engineering Pillars
 
 - **Frontend Engineering:** HTML, CSS and JavaScript from scratch, with dashboards, charts and API polling. Learning React next.
